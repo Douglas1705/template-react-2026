@@ -3,7 +3,7 @@ import { HelloWorld } from './components/HelloWorld';
 function App() {
   return (
     <main>
-      <HelloWorld name="Douglas" />
+      <HelloWorld name="Comandante" />
     </main>
   );
 }
